@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avis Clients — Lamia Barr</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Accueil</a><span>›</span><span style="color:var(--gold-light)">Avis</span></div>
+    <h1>Avis de nos <em>Clientes</em></h1>
+  </div>
+</section>
+
+<section class="reviews-section">
+  <div class="container">
+
+    <!-- Rating Summary -->
+    <div style="display:grid;grid-template-columns:280px 1fr;gap:60px;align-items:center;margin-bottom:70px;padding:50px;background:var(--white);box-shadow:var(--shadow)">
+      <div style="text-align:center">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:90px;color:var(--dark);line-height:1">4.9</div>
+        <div style="display:flex;justify-content:center;gap:4px;margin:10px 0">
+          <span style="color:var(--gold);font-size:22px">★★★★★</span>
+        </div>
+        <div style="font-size:13px;color:var(--text-light)">Basé sur 320 avis</div>
+      </div>
+      <div>
+        <div style="margin-bottom:12px;display:flex;align-items:center;gap:14px">
+          <span style="font-size:13px;min-width:20px">5★</span>
+          <div style="flex:1;height:8px;background:var(--cream2);border-radius:4px;overflow:hidden">
+            <div style="width:88%;height:100%;background:var(--gold);border-radius:4px"></div>
+          </div>
+          <span style="font-size:13px;color:var(--text-light);min-width:36px">88%</span>
+        </div>
+        <div style="margin-bottom:12px;display:flex;align-items:center;gap:14px">
+          <span style="font-size:13px;min-width:20px">4★</span>
+          <div style="flex:1;height:8px;background:var(--cream2);border-radius:4px;overflow:hidden">
+            <div style="width:9%;height:100%;background:var(--gold);border-radius:4px"></div>
+          </div>
+          <span style="font-size:13px;color:var(--text-light);min-width:36px">9%</span>
+        </div>
+        <div style="margin-bottom:12px;display:flex;align-items:center;gap:14px">
+          <span style="font-size:13px;min-width:20px">3★</span>
+          <div style="flex:1;height:8px;background:var(--cream2);border-radius:4px;overflow:hidden">
+            <div style="width:2%;height:100%;background:var(--gold-light);border-radius:4px"></div>
+          </div>
+          <span style="font-size:13px;color:var(--text-light);min-width:36px">2%</span>
+        </div>
+        <div style="margin-bottom:12px;display:flex;align-items:center;gap:14px">
+          <span style="font-size:13px;min-width:20px">2★</span>
+          <div style="flex:1;height:8px;background:var(--cream2);border-radius:4px;overflow:hidden">
+            <div style="width:1%;height:100%;background:var(--gold-light);border-radius:4px"></div>
+          </div>
+          <span style="font-size:13px;color:var(--text-light);min-width:36px">1%</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:14px">
+          <span style="font-size:13px;min-width:20px">1★</span>
+          <div style="flex:1;height:8px;background:var(--cream2);border-radius:4px;overflow:hidden">
+            <div style="width:0%;height:100%;background:#ccc;border-radius:4px"></div>
+          </div>
+          <span style="font-size:13px;color:var(--text-light);min-width:36px">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Leave a Review -->
+    <div class="review-form">
+      <h3 style="font-size:28px;margin-bottom:8px">Laisser un avis</h3>
+      <p style="font-size:14px;color:var(--text-light);margin-bottom:28px">Partagez votre expérience chez Lamia Barr</p>
+      <form id="review-form">
+        <div style="margin-bottom:20px">
+          <label style="font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--text-light);display:block;margin-bottom:12px">Votre note *</label>
+          <div class="rating-input">
+            <span class="rating-star">★</span>
+            <span class="rating-star">★</span>
+            <span class="rating-star">★</span>
+            <span class="rating-star">★</span>
+            <span class="rating-star">★</span>
+          </div>
+          <input type="hidden" id="rating-value" value="0">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Votre nom *</label>
+            <input type="text" placeholder="Votre prénom et nom" required>
+          </div>
+          <div class="form-group">
+            <label>Service utilisé</label>
+            <select>
+              <option>-- Choisir --</option>
+              <option>Coiffure & Brushing</option>
+              <option>Onglerie & Nail Art</option>
+              <option>Maquillage Mariée</option>
+              <option>Soins Visage</option>
+              <option>Hammam & Épilation</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Votre avis *</label>
+          <textarea placeholder="Décrivez votre expérience chez Lamia Barr..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold"><span>Publier mon avis</span></button>
+      </form>
+    </div>
+
+    <!-- Reviews Grid -->
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars"><span>★★★★★</span></div>
+        <p class="review-text">Un salon exceptionnel ! La coiffure mariée était exactement ce que je voulais. L'équipe est aux petits soins et très professionnelle.</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=100&q=80" alt="Salma"></div>
+          <div><span class="reviewer-name">Salma Benali</span><span class="review-date">Mars 2025 · Coiffure Mariée</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><span>★★★★★</span></div>
+        <p class="review-text">Le nail art était magnifique, exactement ce que je voulais. L'équipe est très professionnelle et à l'écoute. Je reviens chaque mois !</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=100&q=80" alt="Nadia"></div>
+          <div><span class="reviewer-name">Nadia Khoury</span><span class="review-date">Février 2025 · Onglerie</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><span>★★★★★</span></div>
+        <p class="review-text">Cadre luxueux, accueil chaleureux. Les soins visage sont incroyables, ma peau n'a jamais été aussi belle. Merci Lamia !</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=100&q=80" alt="Zineb"></div>
+          <div><span class="reviewer-name">Zineb Alaoui</span><span class="review-date">Janvier 2025 · Soins Visage</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><span>★★★★☆</span></div>
+        <p class="review-text">Très bonne expérience dans l'ensemble. Le brushing était parfait. J'aurais juste aimé un peu moins d'attente à l'accueil.</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Lila"></div>
+          <div><span class="reviewer-name">Lila Mansouri</span><span class="review-date">Décembre 2024 · Brushing</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><span>★★★★★</span></div>
+        <p class="review-text">J'ai adoré le pack mariée ! Maquillage, coiffure et ongles — tout était parfait pour mon mariage. Je recommande les yeux fermés.</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=100&q=80" alt="Fatima"></div>
+          <div><span class="reviewer-name">Fatima Ezzahraoui</span><span class="review-date">Novembre 2024 · Pack Mariée</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><span>★★★★★</span></div>
+        <p class="review-text">Les extensions de cils sont parfaites, très naturelles et durables. L'esthéticienne est une vraie artiste. Je suis ravie !</p>
+        <div class="review-author">
+          <div class="review-avatar"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=100&q=80" alt="Hana"></div>
+          <div><span class="reviewer-name">Hana Oufkir</span><span class="review-date">Octobre 2024 · Extensions Cils</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/partials.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

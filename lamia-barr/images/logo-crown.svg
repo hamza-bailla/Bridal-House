@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#9B7B42;stop-opacity:1" />
+      <stop offset="40%" style="stop-color:#E8D5B0;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#C9A96E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9B7B42;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8D5B0;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#C9A96E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9B7B42;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crown shape -->
+  <!-- Base bar -->
+  <rect x="60" y="72" width="200" height="8" rx="2" fill="url(#goldGrad)"/>
+  <!-- Bottom decorative line -->
+  <rect x="55" y="82" width="210" height="2" rx="1" fill="url(#goldGrad)" opacity="0.6"/>
+
+  <!-- Crown left outer point -->
+  <polygon points="70,72 80,32 90,72" fill="url(#goldGrad2)"/>
+  <!-- Crown left inner valley -->
+  <polygon points="90,72 100,52 110,72" fill="url(#goldGrad2)"/>
+  <!-- Crown center peak (tallest) -->
+  <polygon points="110,72 130,14 150,72" fill="url(#goldGrad2)"/>
+  <!-- Crown right inner valley -->
+  <polygon points="150,72 160,52 170,72" fill="url(#goldGrad2)"/>
+  <!-- Crown right outer point -->
+  <polygon points="170,72 180,32 190,72" fill="url(#goldGrad2)"/>
+
+  <!-- Gem on center peak -->
+  <polygon points="130,22 136,30 130,36 124,30" fill="#E8D5B0" opacity="0.9"/>
+  <polygon points="130,24 134,30 130,34 126,30" fill="#fff" opacity="0.5"/>
+
+  <!-- Gem left outer -->
+  <circle cx="80" cy="36" r="4" fill="#C9A96E"/>
+  <circle cx="80" cy="36" r="2" fill="#E8D5B0" opacity="0.7"/>
+
+  <!-- Gem right outer -->
+  <circle cx="180" cy="36" r="4" fill="#C9A96E"/>
+  <circle cx="180" cy="36" r="2" fill="#E8D5B0" opacity="0.7"/>
+
+  <!-- Decorative dots on base -->
+  <circle cx="80" cy="76" r="2.5" fill="#E8D5B0" opacity="0.8"/>
+  <circle cx="100" cy="76" r="2" fill="#C9A96E" opacity="0.7"/>
+  <circle cx="160" cy="76" r="2" fill="#C9A96E" opacity="0.7"/>
+  <circle cx="180" cy="76" r="2.5" fill="#E8D5B0" opacity="0.8"/>
+  <circle cx="130" cy="76" r="3" fill="#E8D5B0" opacity="0.9"/>
+
+  <!-- BRIDAL HOUSE text inside crown base area -->
+  <text x="130" y="72" 
+        font-family="Cormorant Garamond, Georgia, serif" 
+        font-size="11" 
+        font-weight="400"
+        letter-spacing="4"
+        fill="url(#goldGrad)"
+        text-anchor="middle"
+        dominant-baseline="middle"
+        opacity="0.95">BRIDAL HOUSE</text>
+
+  <!-- LAMIA BARR main text below -->
+  <text x="130" y="100" 
+        font-family="Cormorant Garamond, Georgia, serif" 
+        font-size="22" 
+        font-weight="500"
+        letter-spacing="6"
+        fill="url(#goldGrad)"
+        text-anchor="middle">LAMIA BARR</text>
+
+  <!-- thin decorative lines flanking LAMIA BARR -->
+  <line x1="30" y1="100" x2="68" y2="100" stroke="#C9A96E" stroke-width="0.5" opacity="0.6"/>
+  <line x1="192" y1="100" x2="230" y2="100" stroke="#C9A96E" stroke-width="0.5" opacity="0.6"/>
+  <circle cx="30" cy="100" r="1.5" fill="#C9A96E" opacity="0.6"/>
+  <circle cx="230" cy="100" r="1.5" fill="#C9A96E" opacity="0.6"/>
+</svg>

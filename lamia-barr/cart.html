@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Panier — Lamia Barr</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=1600&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Accueil</a><span>›</span><span style="color:var(--gold-light)">Mon Panier</span></div>
+    <h1>Mon <em>Panier</em></h1>
+  </div>
+</section>
+
+<section class="cart-table-wrap">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 360px;gap:50px;align-items:start" class="cart-layout">
+      <div>
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Produit</th>
+              <th>Prix</th>
+              <th>Quantité</th>
+              <th>Total</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cart-tbody">
+            <tr><td colspan="5" style="text-align:center;padding:60px;color:var(--text-light)">Chargement...</td></tr>
+          </tbody>
+        </table>
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a href="shop.html" class="btn btn-outline">← Continuer les achats</a>
+        </div>
+      </div>
+
+      <div class="cart-summary">
+        <h3>Récapitulatif</h3>
+        <div class="summary-row"><span>Sous-total</span><span id="cart-subtotal">0 MAD</span></div>
+        <div class="summary-row"><span>Livraison</span><span>30 MAD</span></div>
+        <div class="summary-row"><span>Remise</span><span style="color:var(--gold)">- 0 MAD</span></div>
+        <div class="summary-row total"><span>Total</span><span id="cart-total">0 MAD</span></div>
+        <div class="form-group" style="margin-top:20px">
+          <label>Code promo</label>
+          <div style="display:flex;gap:8px">
+            <input type="text" placeholder="Ex: MARIEE30" style="flex:1;padding:12px 14px;border:1px solid var(--border);background:var(--cream);font-size:13px;outline:none">
+            <button class="btn btn-dark" style="padding:12px 18px;font-size:11px" onclick="showToast('Code appliqué !')"><span>OK</span></button>
+          </div>
+        </div>
+        <button class="btn btn-gold" style="width:100%;justify-content:center;padding:18px;margin-top:10px" onclick="showToast('Redirection vers le paiement...')">
+          <span>Passer la commande</span>
+        </button>
+        <p style="font-size:11px;color:var(--text-light);text-align:center;margin-top:14px">
+          Paiement sécurisé · Livraison Casablanca
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/partials.js"></script>
+<script src="js/main.js"></script>
+<style>
+  @media(max-width:900px){.cart-layout{grid-template-columns:1fr !important}}
+</style>
+</body>
+</html>

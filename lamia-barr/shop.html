@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique — Lamia Barr</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=1600&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Accueil</a><span>›</span><span style="color:var(--gold-light)">Boutique</span></div>
+    <h1>Notre <em>Boutique</em></h1>
+  </div>
+</section>
+
+<section style="padding:80px 0;background:var(--cream2)">
+  <div class="container">
+
+    <!-- Filters + Sort -->
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:40px;flex-wrap:wrap;gap:20px">
+      <div class="products-filter" style="margin:0">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="soin">Soins</button>
+        <button class="filter-btn" data-filter="couleur">Coloration</button>
+        <button class="filter-btn" data-filter="ongles">Ongles</button>
+        <button class="filter-btn" data-filter="parfum">Parfums</button>
+        <button class="filter-btn" data-filter="accessoire">Accessoires</button>
+      </div>
+      <select style="padding:10px 20px;border:1px solid var(--border);background:var(--white);font-size:13px;color:var(--text);outline:none;cursor:pointer">
+        <option>Trier par : Popularité</option>
+        <option>Prix croissant</option>
+        <option>Prix décroissant</option>
+        <option>Nouveautés</option>
+      </select>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- Product 1 -->
+      <div class="product-card" data-category="soin">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=400&q=80" alt="Sérum">
+          <span class="product-badge">Nouveau</span>
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p1','Sérum Éclat Premium',290,'https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=400&q=80')" title="Favoris">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Soins</div>
+          <div class="product-name">Sérum Éclat Premium</div>
+          <div class="product-footer">
+            <div class="product-price">290 MAD</div>
+            <button class="add-cart-btn" onclick="addToCart('p1','Sérum Éclat Premium',290,'https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card" data-category="couleur">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400&q=80" alt="Coloration">
+          <span class="product-badge sale">-20%</span>
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p2','Kit Coloration Luxe',180,'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Coloration</div>
+          <div class="product-name">Kit Coloration Luxe</div>
+          <div class="product-footer">
+            <div class="product-price">180 MAD <span class="old">225 MAD</span></div>
+            <button class="add-cart-btn" onclick="addToCart('p2','Kit Coloration Luxe',180,'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card" data-category="ongles">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80" alt="Vernis">
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p3','Vernis Gel Professionnel',95,'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Ongles</div>
+          <div class="product-name">Vernis Gel Professionnel</div>
+          <div class="product-footer">
+            <div class="product-price">95 MAD</div>
+            <button class="add-cart-btn" onclick="addToCart('p3','Vernis Gel Professionnel',95,'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card" data-category="parfum">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80" alt="Parfum">
+          <span class="product-badge">Exclusif</span>
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p4','Parfum Oriental Rose',450,'https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Parfums</div>
+          <div class="product-name">Parfum Oriental Rose</div>
+          <div class="product-footer">
+            <div class="product-price">450 MAD</div>
+            <button class="add-cart-btn" onclick="addToCart('p4','Parfum Oriental Rose',450,'https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-card" data-category="soin">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=400&q=80" alt="Huile">
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p5','Huile Argan Précieuse',195,'https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Soins</div>
+          <div class="product-name">Huile Argan Précieuse</div>
+          <div class="product-footer">
+            <div class="product-price">195 MAD</div>
+            <button class="add-cart-btn" onclick="addToCart('p5','Huile Argan Précieuse',195,'https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-card" data-category="accessoire">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80" alt="Accessoire">
+          <span class="product-badge sale">-15%</span>
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p6','Brosse Professionnelle',130,'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Accessoires</div>
+          <div class="product-name">Brosse Professionnelle</div>
+          <div class="product-footer">
+            <div class="product-price">130 MAD <span class="old">153 MAD</span></div>
+            <button class="add-cart-btn" onclick="addToCart('p6','Brosse Professionnelle',130,'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-card" data-category="ongles">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80" alt="Kit ongles">
+          <span class="product-badge">Nouveau</span>
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p7','Kit Nail Art Complet',220,'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Ongles</div>
+          <div class="product-name">Kit Nail Art Complet</div>
+          <div class="product-footer">
+            <div class="product-price">220 MAD</div>
+            <button class="add-cart-btn" onclick="addToCart('p7','Kit Nail Art Complet',220,'https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-card" data-category="parfum">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80" alt="Brume">
+          <div class="product-actions">
+            <button class="product-action-btn" onclick="addToWishlist('p8','Brume Cheveux Dorée',140,'https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Parfums</div>
+          <div class="product-name">Brume Cheveux Dorée</div>
+          <div class="product-footer">
+            <div class="product-price">140 MAD</div>
+            <button class="add-cart-btn" onclick="addToCart('p8','Brume Cheveux Dorée',140,'https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80')">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="js/partials.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

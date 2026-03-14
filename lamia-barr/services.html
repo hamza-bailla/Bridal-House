@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Lamia Barr</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .price-table { width:100%; border-collapse:collapse; margin-top:20px; }
+    .price-table tr { border-bottom:1px solid var(--border); }
+    .price-table td { padding:14px 0; font-size:14px; color:var(--text); }
+    .price-table td:last-child { text-align:right; font-weight:500; color:var(--gold); }
+    .service-section-block { padding:80px 0; }
+    .service-section-block:nth-child(even) { background:var(--cream2); }
+    .service-block-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+    .service-block-grid.reverse { direction:rtl; }
+    .service-block-grid.reverse > * { direction:ltr; }
+    @media(max-width:900px){ .service-block-grid { grid-template-columns:1fr; direction:ltr !important; } }
+  </style>
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1600&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Accueil</a><span>›</span><span style="color:var(--gold-light)">Services</span></div>
+    <h1>Nos <em>Services</em></h1>
+  </div>
+</section>
+
+<!-- Coiffure -->
+<div class="service-section-block">
+  <div class="container">
+    <div class="service-block-grid">
+      <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80" alt="Coiffure" style="width:100%;aspect-ratio:4/3;object-fit:cover;">
+      <div>
+        <span class="section-label">01</span>
+        <h2 class="section-title">Coiffure & <em style="font-style:italic;color:var(--gold)">Brushing</em></h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">De la coupe tendance au brushing parfait, nos coiffeurs maîtrisent toutes les techniques pour sublimer vos cheveux.</p>
+        <table class="price-table">
+          <tr><td>Brushing court</td><td>80 MAD</td></tr>
+          <tr><td>Brushing long</td><td>120 MAD</td></tr>
+          <tr><td>Coupe + brushing</td><td>180 MAD</td></tr>
+          <tr><td>Coloration racines</td><td>200 MAD</td></tr>
+          <tr><td>Balayage / Mèches</td><td>à partir de 350 MAD</td></tr>
+          <tr><td>Lissage brésilien</td><td>à partir de 600 MAD</td></tr>
+        </table>
+        <a href="booking.html" class="btn btn-gold" style="margin-top:28px"><span>Prendre rendez-vous</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Onglerie -->
+<div class="service-section-block">
+  <div class="container">
+    <div class="service-block-grid reverse">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700&q=80" alt="Onglerie" style="width:100%;aspect-ratio:4/3;object-fit:cover;">
+      <div>
+        <span class="section-label">02</span>
+        <h2 class="section-title">Onglerie & <em style="font-style:italic;color:var(--gold)">Nail Art</em></h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Manucure, pédicure, gel, semi-permanent et nail art artistique. Chaque ongle est une œuvre d'art.</p>
+        <table class="price-table">
+          <tr><td>Manucure simple</td><td>80 MAD</td></tr>
+          <tr><td>Pose gel</td><td>150 MAD</td></tr>
+          <tr><td>Semi-permanent mains</td><td>120 MAD</td></tr>
+          <tr><td>Pédicure complète</td><td>130 MAD</td></tr>
+          <tr><td>Nail Art (par ongle)</td><td>à partir de 15 MAD</td></tr>
+          <tr><td>Dépose + repose</td><td>180 MAD</td></tr>
+        </table>
+        <a href="booking.html" class="btn btn-gold" style="margin-top:28px"><span>Prendre rendez-vous</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Maquillage -->
+<div class="service-section-block">
+  <div class="container">
+    <div class="service-block-grid">
+      <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700&q=80" alt="Maquillage" style="width:100%;aspect-ratio:4/3;object-fit:cover;">
+      <div>
+        <span class="section-label">03</span>
+        <h2 class="section-title">Maquillage <em style="font-style:italic;color:var(--gold)">Mariée</em></h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Votre jour J mérite le meilleur. Nos maquilleuses créent un look unique et durable pour votre mariage.</p>
+        <table class="price-table">
+          <tr><td>Essai maquillage mariée</td><td>250 MAD</td></tr>
+          <tr><td>Maquillage mariée (jour J)</td><td>500 MAD</td></tr>
+          <tr><td>Maquillage soirée</td><td>300 MAD</td></tr>
+          <tr><td>Maquillage naturel</td><td>200 MAD</td></tr>
+          <tr><td>Pack Mariée (coiffure + maquillage)</td><td>900 MAD</td></tr>
+        </table>
+        <a href="booking.html" class="btn btn-gold" style="margin-top:28px"><span>Prendre rendez-vous</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Soins -->
+<div class="service-section-block">
+  <div class="container">
+    <div class="service-block-grid reverse">
+      <img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?w=700&q=80" alt="Soins" style="width:100%;aspect-ratio:4/3;object-fit:cover;">
+      <div>
+        <span class="section-label">04</span>
+        <h2 class="section-title">Soins <em style="font-style:italic;color:var(--gold)">Visage & Corps</em></h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Des soins sur-mesure adaptés à votre type de peau pour un teint éclatant et une peau régénérée.</p>
+        <table class="price-table">
+          <tr><td>Nettoyage de peau</td><td>180 MAD</td></tr>
+          <tr><td>Soin hydratant</td><td>220 MAD</td></tr>
+          <tr><td>Soin anti-âge</td><td>280 MAD</td></tr>
+          <tr><td>Gommage corps</td><td>200 MAD</td></tr>
+          <tr><td>Massage relaxant (60min)</td><td>300 MAD</td></tr>
+        </table>
+        <a href="booking.html" class="btn btn-gold" style="margin-top:28px"><span>Prendre rendez-vous</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Hammam -->
+<div class="service-section-block">
+  <div class="container">
+    <div class="service-block-grid">
+      <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=700&q=80" alt="Hammam" style="width:100%;aspect-ratio:4/3;object-fit:cover;">
+      <div>
+        <span class="section-label">05</span>
+        <h2 class="section-title">Hammam & <em style="font-style:italic;color:var(--gold)">Épilation</em></h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">Un moment de pure détente dans notre espace hammam, suivi d'une épilation soignée par des expertes.</p>
+        <table class="price-table">
+          <tr><td>Hammam traditionnel</td><td>150 MAD</td></tr>
+          <tr><td>Épilation jambes complètes</td><td>120 MAD</td></tr>
+          <tr><td>Épilation maillot</td><td>80 MAD</td></tr>
+          <tr><td>Épilation aisselles</td><td>50 MAD</td></tr>
+          <tr><td>Pack hammam + épilation complète</td><td>320 MAD</td></tr>
+        </table>
+        <a href="booking.html" class="btn btn-gold" style="margin-top:28px"><span>Prendre rendez-vous</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="js/partials.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
